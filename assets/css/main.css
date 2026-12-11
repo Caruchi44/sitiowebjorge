@@ -15,7 +15,7 @@
 body{
     font-family: "Poppins", sans-serif;
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 400;
 
 }
 ul{
@@ -60,4 +60,24 @@ a{
 .logo-header{
     width: 180px;
 }
+}
+/*QUIENES SOMOS*/
+.quienes-somos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.img-responsive{
+    width: 800px;
+    height: auto;
+
+}
+.p-40{
+    padding: 40px;
+}
+h2{
+    font-size: 36px;
+    font-weight: 800;
+}
+.text-teal{
+    color: var(--teal);
 }
